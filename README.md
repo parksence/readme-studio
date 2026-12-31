@@ -3,10 +3,11 @@
 </p>
 
 <p align="center">
-  <a href="README.ko.md">한국어 (Korean)</a> ·
-  <a href="#install">Install</a> ·
-  <a href="#what-it-does">What It Does</a> ·
-  <a href="#cli-usage">CLI Usage</a>
+  <a href="README.ko.md">한국어</a> ·
+  <a href="README.ja.md">日本語</a> ·
+  <a href="README.zh-CN.md">简体中文</a> ·
+  <a href="https://parksence.github.io/readme-studio/">Website</a> ·
+  <a href="#install">Install</a>
 </p>
 
 <p align="center">

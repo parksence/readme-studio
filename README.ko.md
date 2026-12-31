@@ -4,9 +4,10 @@
 
 <p align="center">
   <a href="README.md">English</a> ·
-  <a href="#설치">설치</a> ·
-  <a href="#주요-기능">주요 기능</a> ·
-  <a href="#사용법">사용법</a>
+  <a href="README.ja.md">日本語</a> ·
+  <a href="README.zh-CN.md">简体中文</a> ·
+  <a href="https://parksence.github.io/readme-studio/">웹사이트</a> ·
+  <a href="#설치">설치</a>
 </p>
 
 `readme-studio`는 텍스트만 빼곡한 GitHub README를 점검하고, AI 티 나는 상투 표현을 제거하며, GitHub에서 바로 재생되는 순수 SVG 애니메이션 터미널 데모와 런칭 초안(Show HN·Reddit·X)을 만들어 주는 멀티 에이전트 스킬 및 무의존성 CLI입니다.

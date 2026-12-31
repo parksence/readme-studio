@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>readme-studio — Turn Plain GitHub READMEs into Visual-First Pages</title>
+  <meta name="description" content="Multi-agent skill & zero-dependency CLI to audit READMEs, strip AI slop, generate animated SVG terminal demos, and build Show HN / Reddit / X launch kits.">
+  <style>
+    :root { --bg:#0b1018; --card:#121926; --border:#243044; --text:#f8fafc; --muted:#94a3b8; --accent:#38bdf8; --green:#34d399; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:ui-sans-serif,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; background:var(--bg); color:var(--text); line-height:1.6; }
+    .wrap { max-width:920px; margin:0 auto; padding:40px 20px 72px; }
+    header { display:flex; justify-content:space-between; align-items:center; margin-bottom:28px; gap:12px; flex-wrap:wrap; }
+    .brand { font-weight:700; font-size:18px; }
+    nav a { color:var(--muted); text-decoration:none; margin-left:18px; font-size:14px; }
+    nav a:hover { color:var(--text); }
+    .hero { width:100%; border-radius:14px; border:1px solid var(--border); display:block; margin-bottom:28px; }
+    h1 { font-size:32px; line-height:1.2; margin:0 0 12px; letter-spacing:-0.03em; }
+    p.lead { color:var(--muted); font-size:16px; margin:0 0 24px; max-width:700px; }
+    .cta { display:flex; gap:12px; flex-wrap:wrap; margin-bottom:32px; }
+    .btn { display:inline-block; padding:10px 18px; border-radius:10px; font-weight:600; font-size:14px; text-decoration:none; }
+    .btn-primary { background:var(--green); color:#052016; }
+    .btn-ghost { border:1px solid var(--border); color:var(--text); background:var(--card); }
+    pre { background:#080c13; border:1px solid var(--border); border-radius:12px; padding:16px 18px; overflow-x:auto; font-size:13.5px; color:#e2e8f0; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:14px; margin:28px 0; }
+    .card { background:var(--card); border:1px solid var(--border); border-radius:12px; padding:18px; }
+    .card h3 { margin:0 0 6px; font-size:15px; color:var(--accent); }
+    .card p { margin:0; font-size:14px; color:var(--muted); }
+    footer { margin-top:48px; padding-top:20px; border-top:1px solid var(--border); color:var(--muted); font-size:13px; display:flex; justify-content:space-between; flex-wrap:wrap; gap:8px; }
+    footer a { color:var(--accent); text-decoration:none; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">readme-studio</div>
+      <nav>
+        <a href="https://github.com/parksence/readme-studio">GitHub</a>
+        <a href="https://github.com/parksence/readme-studio/releases">Releases</a>
+        <a href="https://github.com/parksence/readme-studio/discussions">Discussions</a>
+        <a href="https://parksence.github.io/lan-llm/">lan-llm</a>
+      </nav>
+    </header>
+
+    <img class="hero" src="https://raw.githubusercontent.com/parksence/readme-studio/main/assets/before-after.svg" alt="readme-studio Before and After">
+
+    <h1>Turn plain GitHub READMEs into 3-second visual pages.</h1>
+    <p class="lead">A multi-agent skill (Claude Code, Antigravity, OpenCode, Codex) and zero-dependency Python CLI that audits READMEs, strips AI slop, renders animated SVG demos, and drafts factual launch posts.</p>
+
+    <div class="cta">
+      <a class="btn btn-primary" href="https://github.com/parksence/readme-studio">View on GitHub</a>
+      <a class="btn btn-ghost" href="https://github.com/parksence/readme-studio/blob/main/README.ko.md">한국어 문서</a>
+    </div>
+
+    <pre><code># Claude Code
+claude plugin install readme-studio --marketplace parksence/readme-studio
+
+# Antigravity / Codex / OpenCode
+npx skills add parksence/readme-studio</code></pre>
+
+    <div class="grid">
+      <div class="card"><h3>100-Point Audit</h3><p>Checks top visuals, 1-line install, comparison tables, AI clichés, and accidental path/token leaks.</p></div>
+      <div class="card"><h3>Animated SVG Demos</h3><p>Generates native GitHub-playable terminal demos without external video or GIF hosts.</p></div>
+      <div class="card"><h3>Launch Kit</h3><p>Drafts factual Show HN, Reddit, and X posts timed for a 24-hour Trending window.</p></div>
+    </div>
+
+    <img class="hero" src="https://raw.githubusercontent.com/parksence/readme-studio/main/assets/demo.svg" alt="readme-studio demo">
+
+    <footer>
+      <span>MIT License · Built by Nody</span>
+      <span><a href="https://github.com/parksence/readme-studio">github.com/parksence/readme-studio</a></span>
+    </footer>
+  </div>
+</body>
+</html>
