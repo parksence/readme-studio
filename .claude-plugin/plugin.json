@@ -1,0 +1,10 @@
+{
+  "name": "readme-studio",
+  "description": "Audit and transform plain GitHub READMEs into visual-first, GitHub Trending-ready pages with animated SVG terminal demos and launch kits.",
+  "author": {
+    "name": "parksence",
+    "url": "https://github.com/parksence"
+  },
+  "homepage": "https://github.com/parksence/readme-studio",
+  "license": "MIT"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "parksence",
+  "description": "Agent skills for shipping developer tools that earn GitHub stars.",
+  "owner": {
+    "name": "parksence"
+  },
+  "plugins": [
+    {
+      "name": "readme-studio",
+      "source": "./",
+      "description": "Audit and transform plain GitHub READMEs into visual-first, GitHub Trending-ready pages with animated SVG terminal demos and launch kits."
+    }
+  ]
+}

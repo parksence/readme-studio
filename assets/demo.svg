@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 264" width="920" height="264" role="img" aria-label="readme-studio — audit, demo, launch kit">
+  <style>
+    text { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 13.5px; }
+    .r0 { opacity: 0; animation: show_0 10.1s infinite; }
+@keyframes show_0 { 0%, 0.0% { opacity: 0; } 1.78%, 96% { opacity: 1; } 100% { opacity: 0; } }
+    .r1 { opacity: 0; animation: show_1 10.1s infinite; }
+@keyframes show_1 { 0%, 7.43% { opacity: 0; } 9.21%, 96% { opacity: 1; } 100% { opacity: 0; } }
+    .r2 { opacity: 0; animation: show_2 10.1s infinite; }
+@keyframes show_2 { 0%, 14.85% { opacity: 0; } 16.63%, 96% { opacity: 1; } 100% { opacity: 0; } }
+    .r3 { opacity: 0; animation: show_3 10.1s infinite; }
+@keyframes show_3 { 0%, 22.28% { opacity: 0; } 24.06%, 96% { opacity: 1; } 100% { opacity: 0; } }
+    .r4 { opacity: 0; animation: show_4 10.1s infinite; }
+@keyframes show_4 { 0%, 29.7% { opacity: 0; } 31.49%, 96% { opacity: 1; } 100% { opacity: 0; } }
+    .r5 { opacity: 0; animation: show_5 10.1s infinite; }
+@keyframes show_5 { 0%, 37.13% { opacity: 0; } 38.91%, 96% { opacity: 1; } 100% { opacity: 0; } }
+  </style>
+  <rect width="920" height="264" rx="12" fill="#0d1117" stroke="#263042" stroke-width="1.5"/>
+  <rect x="0" y="0" width="920" height="38" rx="12" fill="#161b22"/>
+  <rect x="0" y="26" width="920" height="12" fill="#161b22"/>
+  <circle cx="22" cy="19" r="6" fill="#ff5f56"/>
+  <circle cx="42" cy="19" r="6" fill="#ffbd2e"/>
+  <circle cx="62" cy="19" r="6" fill="#27c93f"/>
+  <text x="460" y="23" text-anchor="middle" fill="#8b949e" font-size="12">readme-studio — audit, demo, launch kit</text>
+  <g class="r0"><text x="28" y="64" fill="#38bdf8" font-weight="700">$</text><text x="46" y="64" fill="#f8fafc" font-weight="600">python3 scripts/studio.py audit ./readme-studio</text></g>
+  <text class="r1" x="28" y="90" fill="#34d399">Score: 100/100 | slop_hits=0 | privacy_leaks=0</text>
+  <g class="r2"><text x="28" y="116" fill="#38bdf8" font-weight="700">$</text><text x="46" y="116" fill="#f8fafc" font-weight="600">python3 scripts/studio.py demo ./readme-studio --out assets/demo.svg</text></g>
+  <text class="r3" x="28" y="142" fill="#34d399">Wrote animated SVG demo -&gt; assets/demo.svg</text>
+  <g class="r4"><text x="28" y="168" fill="#38bdf8" font-weight="700">$</text><text x="46" y="168" fill="#f8fafc" font-weight="600">python3 scripts/studio.py launch-kit ./readme-studio --out LAUNCH_KIT.md</text></g>
+  <text class="r5" x="28" y="194" fill="#34d399">Wrote Show HN + Reddit + X drafts -&gt; LAUNCH_KIT.md</text>
+  <text x="28" y="248" fill="#64748b" font-family="ui-sans-serif, -apple-system, sans-serif" font-size="12">Pure SVG animation · zero dependencies · renders natively on GitHub</text>
+</svg>
